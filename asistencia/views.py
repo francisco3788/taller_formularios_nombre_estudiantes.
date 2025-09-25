@@ -1,0 +1,18 @@
+from django.shortcuts import render
+
+# Create your views here.
+from django.shortcuts import render, redirect
+from .forms import AsistenciaForm
+
+def registrar_asistencia(request):
+    if request.method == 'POST':
+        form = AsistenciaForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect('asistencia_success')
+    else:
+        form = AsistenciaForm()
+    return render(request, 'asistencia/form.html', {'form': form})
+
+def asistencia_success(request):
+    return render(request, 'asistencia/success.html')
