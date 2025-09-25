@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Taller Formularios</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:2rem;}
+    .card{max-width:720px;border:1px solid #ddd;border-radius:12px;padding:1.25rem;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+    .actions{margin-top:1rem;display:flex;gap:.5rem}
+    a.btn,button{padding:.6rem 1rem;border-radius:10px;border:1px solid #ccc;background:#f7f7f7;cursor:pointer;text-decoration:none}
+    label{display:block;margin:.5rem 0 .2rem}
+    input,select,textarea{width:100%;padding:.6rem;border:1px solid #ccc;border-radius:8px}
+  </style>
+</head>
+<body>
+  <h1>Taller – Formularios</h1>
+  <nav class="actions">
+    <a class="btn" href="/asistencia/">Registrar asistencia</a>
+    <a class="btn" href="/solicitudes/">Enviar solicitud</a>
+    <a class="btn" href="/admin/">Admin</a>
+  </nav>
+  <hr>
+  {% block content %}{% endblock %}
+</body>
+</html>
+
